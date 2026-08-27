@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  chandu:
+  - apiVersion: v2
+    appVersion: bus
+    created: "2026-08-27T05:01:23.67586688Z"
+    description: A Helm chart for Kubernetes
+    digest: 24b52ee62525cbd3de4dcec4c69adb99d6718ecaa01e249f9f0492008275a995
+    name: chandu
+    type: application
+    urls:
+    - chandu-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-08-27T05:01:23.675080129Z"
